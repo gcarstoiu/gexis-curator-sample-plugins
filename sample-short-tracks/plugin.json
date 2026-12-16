@@ -2,12 +2,20 @@
   "contract": 0,
   "id": "sample-short-tracks",
   "name": "Short tracks (sample)",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "licence": "GPL-3.0-or-later",
-  "kinds": ["report_check"],
+  "kinds": [
+    "report_check"
+  ],
   "form": "python",
   "entry": "short_tracks:ShortTracks",
   "settings": [
-    {"key": "seconds", "type": "number", "default": 30, "label": "Shorter than, in seconds"}
+    {
+      "key": "seconds",
+      "type": "number",
+      "default": 30,
+      "label": "Shorter than, in seconds",
+      "note": "Albums with a track shorter than this are listed in the health report."
+    }
   ]
 }
